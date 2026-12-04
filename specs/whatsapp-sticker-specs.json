@@ -1,0 +1,44 @@
+{
+  "project": "MemeSoundSticker",
+  "homepage": "https://memesoundsticker.com/",
+  "privacy_model": "100% browser-local (HTML5 Canvas + Web Audio API); zero server upload; never used for AI training",
+  "pricing": {
+    "cost_usd": 0,
+    "unlimited_exports": true,
+    "watermark": false,
+    "signup_required": false
+  },
+  "formats": {
+    "sound_meme_mp4": {
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "1:1",
+      "min_duration_sec": 1.0,
+      "max_duration_sec": 8.0,
+      "default_duration_sec": 4.0,
+      "recommended_max_duration_sec": 5.0,
+      "recommended_max_bytes": 2097152,
+      "audio_supported": true,
+      "whatsapp_send_tip": "Send as Video with the GIF toggle switched OFF to preserve the audio track."
+    },
+    "static_webp_sticker": {
+      "width": 512,
+      "height": 512,
+      "margin_px": 16,
+      "max_bytes": 102400,
+      "audio_supported": false
+    },
+    "animated_webp_sticker": {
+      "width": 512,
+      "height": 512,
+      "max_duration_sec": 10.0,
+      "max_bytes": 512000,
+      "audio_supported": false
+    }
+  },
+  "supported_inputs": {
+    "images": ["jpg", "jpeg", "png", "webp"],
+    "videos": ["mp4", "mov", "webm"],
+    "audio": ["opus", "ogg", "mp3", "m4a", "wav"]
+  }
+}
