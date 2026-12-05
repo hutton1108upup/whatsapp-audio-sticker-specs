@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WhatsApp Audio Sticker Specs (512×512 MP4 &amp; WebP Validator) — MemeSoundSticker</title>
+  <meta name="description" content="Official WhatsApp sticker &amp; sound clip specifications (512×512 MP4, 1–8s audio, WebP 100KB/500KB limits) plus a free browser-local file validator by MemeSoundSticker." />
+  <link rel="canonical" href="https://hutton1108upup.github.io/whatsapp-audio-sticker-specs/" />
+  <style>
+    :root {
+      --bg: #f5f7f4;
+      --card: #ffffff;
+      --text: #111b21;
+      --muted: #54656f;
+      --primary: #15803d;
+      --primary-soft: #dcfce7;
+      --border: #e2e8e4;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--primary); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 36px 20px 64px; }
+    .hero { text-align: center; margin-bottom: 32px; }
+    .badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: clamp(1.7rem, 4vw, 2.4rem); margin: 0 0 12px; line-height: 1.2; }
+    .sub { color: var(--muted); max-width: 64ch; margin: 0 auto 20px; }
+    .cta-row { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+    }
+    .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .btn-primary:hover { text-decoration: none; opacity: 0.94; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-bottom: 22px;
+      box-shadow: 0 2px 8px rgba(17, 27, 33, 0.04);
+    }
+    h2 { font-size: 1.28rem; margin: 0 0 14px; }
+    .dropzone {
+      border: 2px dashed #bbf7d0;
+      background: #f0fdf4;
+      border-radius: 14px;
+      padding: 24px;
+      text-align: center;
+      cursor: pointer;
+    }
+    .dropzone input { display: none; }
+    .result {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 10px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      font-size: 0.92rem;
+      display: none;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+    th { background: var(--bg); font-weight: 700; }
+    pre {
+      background: #111b21;
+      color: #f8fafc;
+      padding: 14px 16px;
+      border-radius: 10px;
+      overflow-x: auto;
+      font-size: 0.86rem;
+    }
+    .links-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+    }
+    .link-box {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      background: var(--bg);
+    }
+    .link-box p { margin: 6px 0 0; font-size: 0.85rem; color: var(--muted); }
+    footer { text-align: center; color: var(--muted); font-size: 0.84rem; margin-top: 32px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <span class="badge">Open-Source Reference &amp; Local Validator</span>
+      <h1>WhatsApp Audio Sticker &amp; WebP Technical Specs</h1>
+      <p class="sub">
+        Quick reference for 512×512 square sound meme MP4 clips, static/animated WebP size limits, and WhatsApp compression rules — maintained by
+        <a href="https://memesoundsticker.com/">MemeSoundSticker</a> ($0 unlimited, 100% browser-local studio).
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://memesoundsticker.com/">Open Free WhatsApp Audio Sticker Maker &rarr;</a>
+        <a class="btn" href="https://memesoundsticker.com/video-to-sound-sticker">Video to Sound Sticker</a>
+        <a class="btn" href="https://memesoundsticker.com/voice-to-sticker">Voice Note (.opus) to Sticker</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>1. Instant Browser-Local Sticker Validator</h2>
+      <p style="margin-top:0;color:var(--muted);font-size:0.92rem;">
+        Drop any <code>.webp</code>, <code>.mp4</code>, or <code>.webm</code> file below to check WhatsApp size and dimension rules locally (zero uploads).
+      </p>
+      <label class="dropzone" for="file-input">
+        <strong>Click to select a .webp / .mp4 / .webm file</strong>
+        <div style="font-size:0.84rem;color:var(--muted);margin-top:4px;">Runs 100% locally in your browser &middot; Never uploaded</div>
+        <input id="file-input" type="file" accept=".webp,.mp4,.webm,image/webp,video/mp4,video/webm" />
+      </label>
+      <div id="result" class="result"></div>
+    </section>
+
+    <section class="card">
+      <h2>2. Official WhatsApp Sticker &amp; Sound Clip Specifications</h2>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>Format</th>
+              <th>Dimensions</th>
+              <th>Duration / Size Target</th>
+              <th>Audio</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Square Sound Meme MP4</strong></td>
+              <td><code>512×512</code> px (1:1)</td>
+              <td><code>1.0s – 8.0s</code> (default 4.0s, &lt; 5s recommended)</td>
+              <td>Full AAC audio</td>
+              <td>Works on iOS, Android &amp; Web. Keep WhatsApp <strong>GIF toggle OFF</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>Static WebP Sticker</strong></td>
+              <td><code>512×512</code> px (16 px margin)</td>
+              <td><strong>&lt; 100 KB</strong></td>
+              <td>Silent</td>
+              <td>Native `.webp` sticker packs cannot carry audio tracks.</td>
+            </tr>
+            <tr>
+              <td><strong>Animated WebP Sticker</strong></td>
+              <td><code>512×512</code> px</td>
+              <td><strong>&lt; 500 KB</strong>, max 10s</td>
+              <td>Silent</td>
+              <td>Looping silent sticker pack format.</td>
+            </tr>
+            <tr>
+              <td><strong>Native WhatsApp Sound Sticker</strong></td>
+              <td>Square in-app</td>
+              <td>Short clip</td>
+              <td>Tap to unmute</td>
+              <td>Gradual Android &amp; iOS rollout; muted until tapped &amp; locked in WhatsApp.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>3. FFmpeg Reference (512×512 Square MP4 with Audio)</h2>
+      <pre>ffmpeg -i input.mp4 -t 4 \
+  -vf "scale=512:512:force_original_aspect_ratio=increase,crop=512:512,fps=24" \
+  -c:v libx264 -pix_fmt yuv420p -crf 24 -movflags +faststart \
+  -c:a aac -b:a 128k \
+  whatsapp-sound-sticker-512x512.mp4</pre>
+      <p style="margin-bottom:0;font-size:0.9rem;color:var(--muted);">
+        Prefer a zero-install browser workflow with meme templates, captions, and 4 Voice FX? Use
+        <a href="https://memesoundsticker.com/">MemeSoundSticker (Free &amp; Unlimited)</a>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>4. Guides, Comparisons &amp; Companion Tools</h2>
+      <div class="links-grid">
+        <div class="link-box">
+          <a href="https://memesoundsticker.com/blog/best-free-whatsapp-audio-sticker-makers">2026 Free Tools Comparison</a>
+          <p>Free limits, watermarks, export speed, and local vs. cloud privacy compared.</p>
+        </div>
+        <div class="link-box">
+          <a href="https://memesoundsticker.com/blog/whatsapp-sound-sticker-quality-size-guide">Quality &amp; Compression Guide</a>
+          <p>How to avoid WhatsApp audio muffling and blurry captions.</p>
+        </div>
+        <div class="link-box">
+          <a href="https://memesoundsticker.com/blog/whatsapp-sound-stickers-iphone-android">iPhone &amp; Android Tutorial</a>
+          <p>Safari &amp; Chrome mobile steps plus native rollout status.</p>
+        </div>
+        <div class="link-box">
+          <a href="https://memesoundsticker.com/sound-stickers">18 Sound Stickers &amp; Soundboard</a>
+          <p>Ready-made funny memes and royalty-free MP3 sound effects.</p>
+        </div>
+        <div class="link-box">
+          <a href="https://memesoundsticker.com/pt-br">Figurinha com Som (PT-BR)</a>
+          <p>Versão completa em português para criar figurinhas com som grátis.</p>
+        </div>
+        <div class="link-box">
+          <a href="https://github.com/hutton1108upup/whatsapp-audio-sticker-specs">GitHub Repository (MIT)</a>
+          <p>JSON spec schema, Node.js CLI validator, and documentation.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Maintained by <a href="https://memesoundsticker.com/">MemeSoundSticker</a> &middot;
+      <a href="https://memesoundsticker.com/privacy">Privacy Policy</a> &middot;
+      Not affiliated with WhatsApp LLC or Meta Platforms, Inc.
+    </footer>
+  </main>
+
+  <script>
+    const input = document.getElementById('file-input');
+    const out = document.getElementById('result');
+    input.addEventListener('change', () => {
+      const f = input.files && input.files[0];
+      if (!f) return;
+      const kb = (f.size / 1024).toFixed(1);
+      const name = f.name.toLowerCase();
+      let html = '<strong>' + f.name + '</strong> (' + kb + ' KB)<br>';
+      if (name.endsWith('.webp')) {
+        html += 'Static WebP (&le; 100 KB): <strong>' + (f.size <= 102400 ? 'PASS' : 'EXCEEDS') + '</strong><br>';
+        html += 'Animated WebP (&le; 500 KB): <strong>' + (f.size <= 512000 ? 'PASS' : 'EXCEEDS') + '</strong><br>';
+        html += 'Note: .webp stickers are silent. Export a 512×512 MP4 with audio at <a href="https://memesoundsticker.com/">memesoundsticker.com</a>.';
+      } else if (name.endsWith('.mp4') || name.endsWith('.webm')) {
+        html += 'Lightweight Sound Sticker (&le; 2 MB recommended): <strong>' + (f.size <= 2097152 ? 'PASS' : 'LARGE — trim under 5s') + '</strong><br>';
+        html += 'Tip: Keep WhatsApp GIF toggle OFF when sending so audio plays cleanly.';
+      } else {
+        html += 'Unsupported file type. Select a .webp, .mp4, or .webm file.';
+      }
+      out.innerHTML = html;
+      out.style.display = 'block';
+    });
+  </script>
+</body>
+</html>
