@@ -3,6 +3,7 @@
 Open-source technical reference, validation utility, and documentation companion for **[MemeSoundSticker](https://memesoundsticker.com/)** — a **100% free, unlimited, browser-local WhatsApp Audio Sticker Maker & Meme Soundboard**.
 
 [![Live Tool](https://img.shields.io/badge/Live%20Tool-memesoundsticker.com-15803d?style=flat-square)](https://memesoundsticker.com/)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Extension-Install%20Free-2563eb?style=flat-square)](https://chromewebstore.google.com/detail/memesoundsticker-%E2%80%94-whatsa/nmjipffojccemfmfgfnkpklblepkfnno)
 [![Price](https://img.shields.io/badge/Price-%240%20Unlimited-15803d?style=flat-square)](https://memesoundsticker.com/blog/best-free-whatsapp-audio-sticker-makers)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Browser%20Local-0f172a?style=flat-square)](https://memesoundsticker.com/privacy)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](./LICENSE)
